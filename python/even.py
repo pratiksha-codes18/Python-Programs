@@ -1,0 +1,2 @@
+name="Pratiksha"
+print(name)
